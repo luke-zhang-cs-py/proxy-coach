@@ -1134,7 +1134,7 @@
       ["Jamie L.", "3 weeks", S.stats.conversations, S.stats.appointments, m.live, S.stats.deals, money(m.waiting), oc.done + " of " + oc.total + " steps"],
       ["Taylor B.", "2 years", 31, 7, 4, 2, "$3,840", "Done"],
       ["Morgan C.", "6 weeks", 9, 1, 0, 0, "$0", "Disclosure forms not set up"],
-      ["Riley round.", "1 year", 22, 5, 2, 1, "$1,900", "Done"]
+      ["Riley P.", "1 year", 22, 5, 2, 1, "$1,900", "Done"]
     ];
     var tb = el("tbody");
     rows.forEach(function (r) { tb.appendChild(el("tr", null, r.map(function (c, i) { return el("td", { class: i >= 2 && i <= 6 ? "num" : "", text: String(c) }); }))); });
@@ -1145,7 +1145,7 @@
     var tips = [];
     if (n) tips.push(n + (n === 1 ? " item is" : " items are") + " waiting on you. Agents get paid and listings go live faster when these clear within a day.");
     tips.push("Morgan C. hasn't logged a call in three days and hasn't set up disclosure forms. A short check-in this morning could get the week back on track.");
-    tips.push("Riley round.'s follow-ups slipped to 48 hours. Suggest the follow-up practice round.");
+    tips.push("Riley P.'s follow-ups slipped to 48 hours. Suggest the follow-up practice round.");
     tips.push("Jamie L. has a listing presentation tomorrow, and the seller may push on commission. Point Jamie to the commission practice round.");
     v.appendChild(el("ul", { class: "tight coach" }, tips.map(function (t) { return el("li", { text: t }); })));
 
